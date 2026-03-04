@@ -3,7 +3,7 @@
 
 let username="alice"
 
-console.log
+console.log(username)
 
 var age=20
 console.log(age)
